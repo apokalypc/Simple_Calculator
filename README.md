@@ -10,4 +10,6 @@ A basic calculator built in Python that can perform simple arithmetic operations
 
 ## How to Run
 1. Make sure you have Python installed (Python 3 recommended).  
-2. Clone the repository
+2. Clone the repository:
+```bash
+git clone <YOUR_REPO_URL>
